@@ -60,17 +60,17 @@ export default function Categories() {
       </div>
 
       <div className="grid gap-4 lg:grid-cols-[1fr_1.05fr_1fr]">
-        <PhotoCard href="/apparel" src="/category-1.png" title="Apparel" count="340+ products" className="h-[480px] lg:h-[600px]" />
+        <PhotoCard href="/allshopPage?category=Apparel" src="/category-1.png" title="Apparel" count="340+ products" className="h-[480px] lg:h-[600px]" />
 
         <div className="grid gap-4 lg:h-[600px] lg:grid-rows-[1fr_263px]">
-          <PhotoCard href="/accessories" src="/category-2.png" title="Accessories" count="180+ products" className="min-h-[320px]" />
+          <PhotoCard href="/allshopPage?category=Accessories" src="/category-2.png" title="Accessories" count="180+ products" className="min-h-[320px]" />
           <div className="grid grid-cols-2 gap-4">
-            <PromoCard href="/new" label="Just landed" title={["New", "arrivals"]} note="120 new styles" />
+            <PromoCard href="/newinPage" label="Just landed" title={["New", "arrivals"]} note="120 new styles" />
             <PromoCard href="/gift-cards" label="The perfect gift" title={["Gift", "cards"]} note="From $25" dark />
           </div>
         </div>
 
-        <PhotoCard href="/home-living" src="/category-3.png" title="Home & Living" count="95+ products" className="h-[480px] lg:h-[600px]" />
+        <PhotoCard href="/allshopPage?category=Home%20%26%20Living" src="/category-3.png" title="Home & Living" count="95+ products" className="h-[480px] lg:h-[600px]" />
       </div>
     </section>
   );

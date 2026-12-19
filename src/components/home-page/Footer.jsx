@@ -11,7 +11,7 @@ const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["nor
 const serifFont = "font-[family-name:var(--font-serif)]";
 
 const columns = {
-  Shop: [["New arrivals", "/new"], ["Apparel", "/apparel"], ["Accessories", "/accessories"], ["Home & Living", "/home-living"], ["Gift cards", "/gift-cards"], ["Sale", "/sale"]],
+  Shop: [["New arrivals", "/newinPage"], ["Apparel", "/allshopPage?category=Apparel"], ["Bags", "/allshopPage?category=Bags"], ["Footwear", "/allshopPage?category=Footwear"], ["Accessories", "/allshopPage?category=Accessories"], ["Watches", "/allshopPage?category=Watches"], ["Audio", "/allshopPage?category=Audio"], ["Home & Living", "/allshopPage?category=Home%20%26%20Living"], ["Sale", "/salePage"]],
   Help: [["Order tracking", "/track"], ["Shipping & delivery", "/shipping"], ["Returns & exchanges", "/returns"], ["Size guide", "/size-guide"], ["FAQ", "/faq"]],
   Company: [["About lumé", "/about"], ["Sustainability", "/sustainability"], ["Journal", "/journal"], ["Careers", "/careers"], ["Contact", "/contact"]],
 };

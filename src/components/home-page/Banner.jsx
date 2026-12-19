@@ -65,11 +65,11 @@ export default function Banner() {
         <div className="absolute bottom-6 left-6 right-6 flex items-center gap-4 rounded-3xl bg-white/75 p-3 backdrop-blur-md sm:right-auto sm:min-w-[344px]">
           <Image src="/bag.png" alt="Mara Leather Tote" width={72} height={72} className="h-[72px] w-[72px] rounded-2xl object-cover" />
           <div className="flex-1">
-            <p className="text-[11px] tracking-widest text-neutral-500">FEATURED</p>
+            <Link href="/product-1" className="block text-[11px] tracking-widest text-neutral-500 hover:text-[#111]">FEATURED</Link>
             <p className="font-medium">Mara Leather Tote</p>
             <p className="text-sm">$189.00</p>
           </div>
-          <Link href="/products/mara-leather-tote" aria-label="View Mara Leather Tote" className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-[#111] text-[#D4F25A]">
+          <Link href="/product-1" aria-label="View Mara Leather Tote" className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-[#111] text-[#D4F25A]">
             <ArrowUpRight size={20} />
           </Link>
         </div>

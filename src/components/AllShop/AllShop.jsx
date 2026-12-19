@@ -28,6 +28,8 @@ const products = [
   make("Sólo Classic 36mm", 159, "Watches", "4 straps", 4.9, 96, "watch", "#F0CBC8", [], "Tan", "Leather", undefined, true, "solo-classic-36mm"),
   make("Halo ANC Headphones", 249, "Audio", "3 colors", 4.7, 389, "headphones", "#BBD1E0", [], "Ivory", "Aluminium", "New in", true, "halo-anc-headphones"),
   make("Terra Speckled Vase", 64, "Home & Living", "2 sizes", 4.8, 58, "vase", "#C29A72", [], "Ivory", "Ceramic", null, false, "terra-speckled-vase"),
+  make("Pampas Stoneware Vase", 78, "Home & Living", "1 size", 4.9, 42, "vase", "#D8C3A5", [], "Sand", "Ceramic", "New in", true, "pampas-stoneware-vase"),
+  make("Sculpted Table Lamp", 112, "Home & Living", "1 size", 4.7, 36, "category-3", "#C9A982", [], "Natural", "Ceramic", null, true, "sculpted-table-lamp"),
 ];
 
 const categories = ["Apparel", "Bags", "Footwear", "Accessories", "Audio", "Watches", "Home & Living"];
@@ -48,8 +50,8 @@ function Group({ title, open = true, children }) {
   );
 }
 
-export default function AllShop() {
-  const [f, setF] = useState(empty);
+export default function AllShop({ initialCategory }) {
+  const [f, setF] = useState(() => ({ ...empty, cats: categories.includes(initialCategory) ? [initialCategory] : [] }));
   const [sort, setSort] = useState("featured");
   const [view, setView] = useState("grid");
   const [limit, setLimit] = useState(PAGE);

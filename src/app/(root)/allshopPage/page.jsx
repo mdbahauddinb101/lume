@@ -1,10 +1,11 @@
 import AllShop from '@/components/AllShop/AllShop'
 import React from 'react'
 
-const page = () => {
+const page = async ({ searchParams }) => {
+  const { category } = await searchParams
   return (
     <>
-      <AllShop />
+      <AllShop initialCategory={category} />
     </>
   )
 }
